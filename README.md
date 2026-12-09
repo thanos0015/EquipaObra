@@ -2,6 +2,8 @@
 
 Sistema de alquiler de equipos para construcción con React 19, TypeScript, .NET 8 y SQL Server para nuestra evaluación de IDAT.
 
+Juan Vichennzo Villarreal Panduro integró en la rama `main` la actualización de este README aportada por Arturo Saldaña.
+
 ## Preparación
 
 Instala el SDK de .NET 8, Node.js y SQL Server LocalDB. Abre una terminal en esta carpeta.
