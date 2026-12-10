@@ -1,0 +1,2 @@
+Archivo temporal para la práctica de Git.
+Temas: adición de equipos a la cotización y cálculo del total de la cotización.
