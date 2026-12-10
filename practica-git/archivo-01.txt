@@ -1,1 +1,0 @@
-Archivo temporal 01 para practicar eliminación y restauración con Git.
