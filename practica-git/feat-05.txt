@@ -1,0 +1,2 @@
+Archivo temporal para la práctica de Git.
+Temas: datos de empresa en la confirmación y fecha de inicio en la confirmación.
