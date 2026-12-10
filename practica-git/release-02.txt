@@ -1,0 +1,2 @@
+Archivo temporal para la práctica de Git.
+Temas: filtros del catálogo y ficha de equipo.
