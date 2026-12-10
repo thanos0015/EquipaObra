@@ -1,0 +1,1 @@
+Archivo temporal 06 para practicar eliminación y restauración con Git.
