@@ -1,1 +1,0 @@
-Archivo temporal 04 para practicar eliminación y restauración con Git.
