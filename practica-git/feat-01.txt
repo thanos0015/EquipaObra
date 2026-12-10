@@ -1,0 +1,2 @@
+Archivo temporal para la práctica de Git.
+Temas: equipos destacados de inicio y listado del catálogo.
