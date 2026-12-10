@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: formulario de empresa y registro de alquiler.
