@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: categorías del catálogo y marcas del catálogo.
