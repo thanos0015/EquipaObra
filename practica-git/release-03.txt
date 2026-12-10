@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: resumen de cotización y descuento por quince días.
