@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: confirmación de alquiler y consulta de alquiler.

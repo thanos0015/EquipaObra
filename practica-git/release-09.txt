@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: paquete de publicación en Azure y rutas de React.
