@@ -1,2 +1,0 @@
-Archivo temporal para la práctica de Git.
-Temas: descripción OpenAPI y pruebas de alquiler en Swagger.
